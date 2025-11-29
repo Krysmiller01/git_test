@@ -1,1 +1,2 @@
 I am adding some text to understand what I am doing
+Lets add a bit more and test out my git skills. 
